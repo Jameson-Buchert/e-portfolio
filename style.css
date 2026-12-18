@@ -482,21 +482,42 @@ z-index: 2;
 }
 */
 
-/* Give the longer BH Holdings description breathing room in its desktop card. */
+/* Let every desktop card grow with its content while the image fills the card. */
 @media (min-width: 901px) and (hover: hover) {
-  .project--bh-holdings .project__description {
-    left: 60px;
-    right: 60px;
-    max-width: none;
+  .project__wrapper {
+    aspect-ratio: 16 / 9;
+    align-items: center;
   }
 
-  .project--bh-holdings .project__description--title {
+  .project__img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .project__description {
+    position: relative;
+    top: auto;
+    left: auto;
+    width: 100%;
+    max-width: none;
+    padding: 48px 60px;
+    overflow-wrap: anywhere;
+    transform: scale(0.7);
+  }
+
+  .project:hover .project__description {
+    transform: scale(1);
+  }
+
+  .project__description--title {
     font-size: 32px;
     line-height: 1.2;
     margin-bottom: 12px;
   }
 
-  .project--bh-holdings .project__description--para {
+  .project__description--para {
     font-size: 18px;
     margin: 12px 0;
   }
