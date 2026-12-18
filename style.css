@@ -482,6 +482,26 @@ z-index: 2;
 }
 */
 
+/* Give the longer BH Holdings description breathing room in its desktop card. */
+@media (min-width: 901px) and (hover: hover) {
+  .project--bh-holdings .project__description {
+    left: 60px;
+    right: 60px;
+    max-width: none;
+  }
+
+  .project--bh-holdings .project__description--title {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  .project--bh-holdings .project__description--para {
+    font-size: 18px;
+    margin: 12px 0;
+  }
+}
+
 /* Footer */
 
 footer{
