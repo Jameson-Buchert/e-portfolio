@@ -19,6 +19,80 @@ h1, h2, h3, h4, h5, h6, span {
   color: rgb(165, 24, 24);
 }
 
+/* Theme Icon */
+
+#theme-icon{
+  display: flex;
+  border: none;
+  font-size: 22px;
+  padding: 0;
+  background-color: transparent;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 300ms ease, transform 300ms ease;
+  
+}
+
+#theme-icon:hover{
+  color: #6c6cbb;
+  transform: rotate(-20deg);
+}
+
+/* Dark Theme */
+
+body.dark-theme {
+  background-color: #121218;
+  color: #D1D1DB;
+}
+
+.dark-theme section:nth-child(even) {
+  background-color: #1C1C26;
+}
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme .personal__logo,
+.dark-theme .nav__link--anchor,
+.dark-theme .language__name,
+.dark-theme #theme-icon {
+  color: #F5F5F7;
+}
+
+.dark-theme .text--color,
+.dark-theme .about-me__link,
+.dark-theme #theme-icon:hover {
+  color: #A5A5F5;
+}
+
+.dark-theme .nav__link--anchor-primary {
+  background-color: #F5F5F7;
+  color: #121218;
+}
+
+.dark-theme .nav__link--anchor-primary:hover {
+  background-color: #A5A5F5;
+  color: #121218;
+}
+
+.dark-theme .link__hover--effect::after,
+.dark-theme .personal__logo::before,
+.dark-theme .personal__logo::after {
+  background-color: #A5A5F5;
+}
+
+.dark-theme .project__wrapper {
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.6);
+}
+
+.dark-theme .project__description--deadline {
+  color: #FFE08A;
+}
+
+.dark-theme footer {
+  background-color: #0D0D12;
+}
+
 h1{
   font-size: 36px;
 }
@@ -106,6 +180,7 @@ li {
 
 .nav__link--list {
   display: flex;
+  align-items: center;
   animation: animate-profile-navbar  800ms 200ms backwards;
 }
 
